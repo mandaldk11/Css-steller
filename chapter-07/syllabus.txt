@@ -1,0 +1,10 @@
+topics- Flaot,Flex-box, grid and media queries-
+1)Float- within container its values can be left,right or none
+2)flexbox-
+-defination
+-flex model
+-flex direction
+-flex properties(container)
+-flex properties(item);
+-grid layout
+-media queries

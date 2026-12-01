@@ -1,0 +1,94 @@
+1) Basic Syntax-
+eg-
+h1{
+  font-size:10px
+}
+2) color Property-
+// change foreground and text color-
+eg- h1{
+  color:red
+}
+3)Including Styles-
+// internal(highest priorty),inline,module/external styling
+4)comments-
+//    /*    */
+5)Mdn documentation
+6)Browser Tools
+7)Selectors
+eg-element Selectors,universal Selectors ,id & class,group eg- h1,h2,h3{
+  color:red
+}
+or//
+
+eg- #heading1,.class{
+  color:red
+}
+
+eg- decendent Selectors-
+#divId p{
+  color:red
+}
+eg-pseudo class-link,hover,visited,active
+ a:link {
+            background-color: aqua;
+        }
+        
+        a:hover {
+            background-color: rgb(0, 255, 0);
+        }
+        
+        a:visited {
+            background-color: rgb(230, 18, 18);
+        }
+        
+        a:active {
+            background-color: rgb(110, 18, 230);
+        }
+
+        //child Selectors-
+         
+        ul li:first-child {
+            background-color: cyan;
+        }
+        
+        ul li:last-child {
+            background-color: rgb(78, 26, 163);
+        }
+        /* //:nth-child */
+        
+        ul li:nth-child(3) {
+            background-color: rgb(94, 167, 26)
+        }
+
+  // pseudo element- 
+     h1::first-letter {
+            background-color: rgb(66, 74, 185);
+        }
+        
+         ::selection {
+            color: green;
+            background-color: rgb(34, 34, 202);
+        }
+        
+        p::first-line {
+            background-color: rgb(27, 27, 160);
+        }
+        
+        h1::before {
+            content: 'Dk is dk';
+        }
+        
+        h1::after {
+            content: 'good bye';
+        }
+        
+        .inputElemet::after {
+            content: '*';
+            color: red;
+        }
+
+        //universal Selector 
+        eg- *{
+            background-color:red
+        }
+8)Dom Refresher and element

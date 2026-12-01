@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display property in css</title>
+    <style>
+        * {
+            font-size: 0px;
+        }
+        
+        .box {
+            height: 50px;
+            width: 50px;
+            border: 1px solid black;
+            background-color: rgb(104, 106, 230);
+            color: black;
+            font-size: 12px;
+            text-align: center;
+            margin: 6px;
+        }
+        
+        #box2 {
+            position: absolute;
+            left: 100px;
+            z-index: 2;
+        }
+        
+        #box3 {
+            position: absolute;
+            left: 110px;
+            z-index: 1;
+            /* top: 500px; */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box" id="box1">Static</div>
+    <div class="box" id="box2">Relative</div>
+    <div class="box" id="box3">Absolute</div>
+    <div class="box" id="box4">fixed</div>
+
+</body>
+
+</html>

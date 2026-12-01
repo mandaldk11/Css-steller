@@ -1,0 +1,26 @@
+1)Background color property
+2)color system-
+//RGBA(0-255,0-255,0-255,alpha-Channel[0.0-1.0]), and browser tool, color-picker
+eg- color:rgb(120, 141, 209)
+
+eg- HEX(hexadecimal codes)(0-15)=total 16 digits[0-9+A-F]
+eg- #fff000
+3)Absolute unit-
+//pixels- dot on screen grid, precision,grapic and web design,browser compatibility, can vary in high DPI(dot per inch) vvimp- 1 inch = 96 px
+4)height and width property-
+eg- of div
+5)Background-image
+   #box {
+            height: 200px;
+            width: 200px;
+            background-color: rgb(173, 135, 209);
+            background-image: url(myntraLogo.jpg);
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: bottom; 
+           // short-hand
+            background: #1a1a2e url("banner.jpg") center / cover no-repeat fixed;
+        }
+6)visibility property-
+    visibility: hidden; //ocupies space
+    visibility: visible; //default

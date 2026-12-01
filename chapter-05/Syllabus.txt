@@ -1,0 +1,18 @@
+// Box-model
+
+1)what is box model-The CSS Box Model is a foundational layout concept in CSS where every HTML element is treated as a rectangular box. It defines how the size of an element is calculated and how elements interact and space themselves relative to one another on a webpage.
+
+2)box-sizing-
+content-box- width + padding+ border = total width
+This is the initial and default value as specified by the CSS standard. The width and height properties include the content, but does not include the padding, border, or margin. For example, .box {width: 350px; border: 10px solid black;} renders a box that is 370px wide.
+border-box-  total width = width of element will shrink and add padding and border
+
+The width and height properties include the content, padding, and border, but do not include the margin. Note that padding and border will be inside of the box. For example, .box {width: 350px; border: 10px solid black;} renders a box that is 350px wide, with the area for content being 330px wide. The content box can't be negative and is floored to 0, making it impossible to use border-box to make the element disappear.
+
+Here, the dimensions of the element are calculated as: width = width of the content, and height = height of the content. (Borders and padding are not included in the calculation.)
+
+2)padding property
+3)margin property-
+if both margin applied on same place over an element then it will take big margin
+4)Border property-
+border and border radius
