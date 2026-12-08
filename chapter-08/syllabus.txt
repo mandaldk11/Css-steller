@@ -1,0 +1,4 @@
+Chapter-08- grid layout in css- helps to create easy layouts like ms excel
+1)grid container> grid items(direct decendents)>grid cells
+2)grid lines- column vs row lines
+3)grid items can overlaps so we can use z-index to stop overlaps

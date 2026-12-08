@@ -1,10 +1,15 @@
 topics- Flaot,Flex-box, grid and media queries-
 1)Float- within container its values can be left,right or none
-2)flexbox-
--defination
--flex model
--flex direction
+2)flexbox- 
+-defination-one direction layout method for arranging items in row or cols
+-flex model-
+-flex direction on container-row, row-reverse,col,col-reverse
 -flex properties(container)
+1)justify content- flex-start,flex-end,center,space-betweeb,space-around,space-evenly
+2)flex-wrap- nowrap(default), wrap,wrap-reverse
+3)align-item
+align-content= shrink the box in center and remove extraa space f
 -flex properties(item);
+align-self=start,center,end
 -grid layout
 -media queries

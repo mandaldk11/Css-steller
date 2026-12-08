@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css grid in css</title>
+    <style>
+        .container {
+            height: 90vh;
+            width: 90vw;
+            background-color: brown;
+            /* grid container properties */
+            display: grid;
+            /* grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr; */
+            grid-template-columns: repeat(3, 1fr);
+            /* grid-template-rows: repeat(3, 1fr); */
+            /* how to set height of the row */
+            grid-template-rows: 33px 1fr 33px;
+            row-gap: 10px;
+            column-gap: 40px;
+            /* justify-items: center; */
+            /* align-items: end; */
+            /* align-items: center; */
+        }
+        
+        .item {
+            height: 10vh;
+            width: 10vw;
+            background-color: rgb(42, 165, 83);
+            /* align-self: start; */
+            /* margin: 5px; */
+        }
+        
+        .item1 {
+            /* grid-column-start: 1;
+            grid-column-end: 4; */
+            /* or  */
+            grid-column: 1/span 3;
+            background-color: black;
+            /* justify-self: center;
+            align-self: start; */
+            place-items: center;
+        }
+        
+        .footer {
+            /* grid-column-start: 1;
+            grid-column-end: 3; */
+            grid-column: 1/span 3;
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <body>
+        <div class="container">
+            <div class="item item1"></div>
+            <!-- Row 1: Header (spans 3 cols) -->
+            <div class="item"></div>
+            <!-- Row 2, Col 1 -->
+            <div class="item"></div>
+            <!-- Row 2, Col 2 -->
+            <div class="item"></div>
+            <!-- Row 2, Col 3 -->
+            <div class="item footer"></div>
+            <!-- Row 3: Footer -->
+        </div>
+    </body>
+
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media queries in css</title>
+
+    <style>
+        div {
+            height: 100px;
+            width: 100px;
+            background-color: rgb(138, 49, 240);
+        }
+        /* exact-600px */
+        
+        @media (width:600px) {
+            div {
+                background-color: brown;
+            }
+        }
+        /* from 600-screen width */
+        
+        @media (min-width:600px) {
+            div {
+                background-color: rgb(15, 2, 2);
+            }
+        }
+        /* from 0px - 600px */
+        
+        @media (max-width:600px) {
+            div {
+                width: 50vw;
+            }
+        }
+        /* concate media queries */
+        
+        @media (min-width:600px)and(max-width:700px) {
+            div {
+                background-color: rgb(224, 166, 31);
+                width: 100vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+    </div>
+</body>
+
+</html>
